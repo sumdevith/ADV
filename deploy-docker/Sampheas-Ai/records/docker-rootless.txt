@@ -1,0 +1,11 @@
+$ docker version --format Client {{.Client.Version}} / Server {{.Server.Version}}
+Client 29.10.2 / Server 29.10.2
+
+transfer 0 0 Loaded image: hello-world:latest
+
+$ docker run --rm --pull=never --network=none hello-world:latest
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: error mounting "proc" to rootfs at "/proc": mount src=proc, dst=/proc, dstFd=/proc/thread-self/fd/16, flags=MS_NOSUID|MS_NODEV|MS_NOEXEC: permission denied
+
+Run 'docker run --help' for more information
+
+

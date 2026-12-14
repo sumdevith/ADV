@@ -1,0 +1,12 @@
+14 Dec 2026   10:36:38   Phnom Penh
+{
+  "model": "unsloth/gemma-4-E4B-it-unsloth-bnb-4bit",
+  "revision": "6f10b2aa522ba471321d8246fd71a3dfa8c5b9a2",
+  "gpu": "Tesla T4",
+  "device": "cuda:0",
+  "active_adapters": [
+    "default"
+  ],
+  "adapter_sha256": "3909d48edbcc125360496cdd60d4a8bb620dd0a21ea90d33f64902236e51f035"
+}
+PASS   The T4 adapter matches the Round 2 training checkpoint.

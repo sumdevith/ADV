@@ -1,0 +1,17 @@
+14 Dec 2026   10:36:38   Phnom Penh
+Docker Engine 29.7.2   Docker Desktop   aarch64
+
+CONTAINER ID   NAMES                                       STATUS                    PORTS
+9db08af1c7bb   sampheas-colab-web-1                        Up 12 minutes (healthy)   127.0.0.1:8766->8765/tcp
+c6c3df13532a   sampheas_ai_khmer_qa_combined_clean-web-1   Up 12 minutes (healthy)   127.0.0.1:8765->8765/tcp
+
+Image     sampheas-colab-web   |   Health    healthy
+
+{
+  "storage": "sqlite",
+  "roles": 17,
+  "questions": 107,
+  "guide": 99,
+  "interview": "gemma_and_rules",
+  "remote_interview": true
+}

@@ -1,0 +1,10 @@
+14 Dec 2026   10:36:43   Phnom Penh
+$ docker exec sampheas-colab-web-1 python -m deploy.check_model
+{"storage": "sqlite", "roles": 17, "questions": 107, "guide": 99, "interview": "gemma_and_rules", "checkpoint": {"model": "unsloth/gemma-4-E4B-it-unsloth-bnb-4bit", "revision": "6f10b2aa522ba471321d8246fd71a3dfa8c5b9a2", "adapter_sha256": "3909d48edbcc125360496cdd60d4a8bb620dd0a21ea90d33f64902236e51f035", "device": "Colab Tesla T4"}, "remote_interview": true}
+Feedback: ឃ្លា «SELECT p.* FROM products p WHERE NOT EXISTS (SELECT 1 FROM order_items i WHERE i.product_id=p.product_id)» បង្ហាញថាអ្នកបានលើកពីការផ្គូផ្គងតាមលេខកូដទំនិញ និងលក្ខខណ្ឌរកមុខទំនិញដែលគ្មានការផ្គូផ្គង។ អ្នកបានគ្របដណ្តប់ចំណុចសំខាន់ៗនៃសំណួរនេះ។
+Grader: gemma | Route: colab
+PASS: guided interview used the verified Gemma adapter on Colab Tesla T4
+
+$ docker exec sampheas-colab-web-1 python -m deploy.check_model --require-local-gpu
+This service routes to Colab. It cannot prove in-container inference.
+Exit code 1

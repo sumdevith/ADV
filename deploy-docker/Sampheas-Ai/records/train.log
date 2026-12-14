@@ -1,0 +1,122 @@
+Prepared training and validation tokens without truncating any examples.
+Loading Gemma on Tesla T4.
+Selected attention projections: 24
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3312: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
+  warnings.warn(
+Measuring validation loss before optimization.
+Validation at 0: 2.77774
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Update 1: training loss 2.35452
+Update 2: training loss 3.47028
+Update 3: training loss 2.62441
+Update 4: training loss 2.69848
+Update 5: training loss 3.03799
+Update 6: training loss 2.50570
+Update 7: training loss 3.59052
+Update 8: training loss 3.05403
+Update 9: training loss 2.43238
+Validation at 9: 2.65096
+Update 10: training loss 2.56582
+Update 11: training loss 3.02843
+Update 12: training loss 3.67373
+Update 13: training loss 2.32841
+Update 14: training loss 2.80147
+Update 15: training loss 2.38635
+Update 16: training loss 2.67267
+Update 17: training loss 2.50056
+Update 18: training loss 3.33107
+Validation at 18: 2.37017
+Update 19: training loss 2.80318
+Update 20: training loss 2.46072
+Update 21: training loss 1.88981
+Update 22: training loss 2.35287
+Update 23: training loss 1.88058
+Update 24: training loss 2.23455
+Update 25: training loss 1.98995
+Update 26: training loss 2.01666
+Update 27: training loss 2.17923
+Validation at 27: 2.02135
+Update 28: training loss 2.62066
+Update 29: training loss 2.09604
+Update 30: training loss 2.39172
+Update 31: training loss 2.09846
+Update 32: training loss 1.98615
+Update 33: training loss 1.85746
+Update 34: training loss 1.77571
+Update 35: training loss 2.15832
+Update 36: training loss 1.82029
+Validation at 36: 1.72603
+Update 37: training loss 1.21604
+Update 38: training loss 2.12999
+Update 39: training loss 1.73153
+Update 40: training loss 1.43749
+Update 41: training loss 1.92764
+Update 42: training loss 1.57398
+Update 43: training loss 1.50724
+Update 44: training loss 2.13010
+Update 45: training loss 1.68810
+Validation at 45: 1.61745
+Update 46: training loss 1.71143
+Update 47: training loss 1.64515
+Update 48: training loss 1.82720
+Update 49: training loss 2.10615
+Update 50: training loss 1.44037
+Update 51: training loss 1.26242
+Update 52: training loss 1.54205
+Update 53: training loss 1.54818
+Update 54: training loss 1.57589
+Validation at 54: 1.55937
+Update 55: training loss 2.00907
+Update 56: training loss 1.94871
+Update 57: training loss 2.24418
+Update 58: training loss 1.66122
+Update 59: training loss 1.90014
+Update 60: training loss 1.64915
+Update 61: training loss 1.66076
+Update 62: training loss 1.64877
+Update 63: training loss 1.88244
+Validation at 63: 1.50316
+Update 64: training loss 1.99115
+Update 65: training loss 1.68103
+Update 66: training loss 1.81278
+Update 67: training loss 1.30169
+Update 68: training loss 1.69395
+Update 69: training loss 1.70975
+Update 70: training loss 1.73492
+Update 71: training loss 1.72277
+Update 72: training loss 2.23542
+Validation at 72: 1.46407
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3289: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+Selected update 72.
+Generating held-out replies with original weights.
+Saved before V3-MD-005-F1
+Saved before V3-HRR-005-F1
+Saved before V3-OD-005-F1
+Saved before V3-CS-006-F1
+Saved before V3-DM-005-F1
+Saved before V3-ALL-005-F1
+Saved before V3-ALL-005-F2
+Generating held-out replies with selected adapter.
+Saved after V3-MD-005-F1
+Saved after V3-HRR-005-F1
+Saved after V3-OD-005-F1
+Saved after V3-CS-006-F1
+Saved after V3-DM-005-F1
+Saved after V3-ALL-005-F1
+Saved after V3-ALL-005-F2
+Complete: 72 optimizer updates and 7 held-out pairs.
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3312: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
+  warnings.warn(
+Selected Gemma adapter 3909d48edbcc125360496cdd60d4a8bb620dd0a21ea90d33f64902236e51f035
+Constrained verdict model ready
+Saved 6/51 replies in 21.9 seconds.
+Saved 12/51 replies in 18.8 seconds.
+Saved 18/51 replies in 14.9 seconds.
+Saved 24/51 replies in 17.7 seconds.
+Saved 30/51 replies in 24.6 seconds.
+Saved 36/51 replies in 16.6 seconds.
+Saved 42/51 replies in 19.2 seconds.
+Saved 48/51 replies in 23.8 seconds.
+Saved 51/51 replies in 13.7 seconds.
+Final feedback sources: Counter({'gemma': 46, 'rules': 5})
